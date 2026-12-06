@@ -199,11 +199,25 @@ def _weather_png(grower: str, farm_slug: str, out_png: Path) -> dict | None:
         f"({growing_season(farm_slug)}); GDD base {GDD_BASE_C:g} °C."
     )
     if partial:
-        caption += (
-            f" {', '.join(str(y) for y in partial)} is still in progress "
-            f"(daily data to {last:%d %b %Y}), so its lines stop there rather "
-            "than being projected to year end."
-        )
+        season_end = datetime.strptime(
+            f"{last.year}-{season_window(farm_slug)[1]}", "%Y-%m-%d"
+        ).date()
+        if last.date() >= season_end:
+            # The record has reached the end of the growing season, so the year
+            # is not "in progress" in any sense a reader cares about: the season
+            # closed and nothing more is expected until the next one starts.
+            caption += (
+                f" {', '.join(str(y) for y in partial)} has reached the season "
+                f"close ({growing_season(farm_slug)}), so the record ends at "
+                f"{last:%d %b %Y} and the calendar year is not projected to "
+                "year end."
+            )
+        else:
+            caption += (
+                f" {', '.join(str(y) for y in partial)} is still in progress "
+                f"(daily data to {last:%d %b %Y}), so its lines stop there rather "
+                "than being projected to year end."
+            )
     return {"label": name, "png": out_png, "caption": caption}
 
 
