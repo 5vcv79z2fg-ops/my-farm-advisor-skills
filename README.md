@@ -28,6 +28,13 @@ Every figure below was rendered by a script in this repository from public,
 keyless data sources (verification fixtures; regenerate them with the
 commands in each example's README).
 
+**Field-season dashboard** — one paddock's season on one axis: per-acquisition
+NDVI with crop stages, daily and cumulative rain, temperature extremes, and
+cumulative GDD. Rendered from the pipeline's daily weather table and a committed
+16-row NDVI series.
+
+[![T5 Tullokan 2025 field-season dashboard](my-farm-advisor/eda/eda-field-season-dashboard/examples/output/fig01_field_season_dashboard.png)](my-farm-advisor/eda/eda-field-season-dashboard/README.md)
+
 ### The images are the demo; the raw data is the product
 
 **Download once, keep forever.** Everything you see rendered below is a thin

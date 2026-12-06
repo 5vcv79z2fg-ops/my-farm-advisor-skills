@@ -24,6 +24,12 @@ subfolder per output family (`field-maps/`, `soil-maps/`, `maturity/`,
 runtime artifacts stay outside the repo under `DATA_PIPELINE_DATA_ROOT`
 (see `ASSET_POLICY.md` at the repo root).
 
+The Assignment 3 field-season dashboard consumes this pipeline's daily weather
+and Sentinel-2 NDVI outputs: one paddock, one season, one aligned figure. Start
+at [`../eda/eda-field-season-dashboard/README.md`](../eda/eda-field-season-dashboard/README.md);
+the rendered image is
+[`../eda/eda-field-season-dashboard/examples/output/fig01_field_season_dashboard.png`](../eda/eda-field-season-dashboard/examples/output/fig01_field_season_dashboard.png).
+
 
 ## Global parity in one paragraph
 
