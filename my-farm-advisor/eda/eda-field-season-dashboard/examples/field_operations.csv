@@ -1,0 +1,5 @@
+field_id,year,operation,date,detail,source
+1153763,2025,tillage,2025-04-05,"disc, target depth 5 cm","grower, 2026-12-06"
+1153763,2025,sowing,2025-05-28,Minotaur barley,"grower, 2026-12-06"
+1153763,2025,fertiliser,2025-06-23,urea,"grower, 2026-12-06"
+1153763,2025,harvest,2025-11-16,,"grower, 2026-12-06"
