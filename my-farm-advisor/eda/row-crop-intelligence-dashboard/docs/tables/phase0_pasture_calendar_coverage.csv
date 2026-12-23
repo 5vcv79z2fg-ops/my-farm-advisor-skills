@@ -1,0 +1,16 @@
+zone,farm_slug,paddock,year,crop_history,pasture_class,sowing_date,sowing_date_status,scenes_audited,valid_base_obs,valid_hvvi_obs,first_scene_date,last_scene_date,median_valid_px,median_scene_cv_pct,season_hvvi_status
+Harden,kanoona,Back of Stewarts,2022,Pasture – Annual Pasture,established_pasture,,sowing_date_not_applicable_established_pasture,16,14,14,2022-04-17,2022-11-25,1295.0,7.95,supported_separate_calendar_window
+Harden,kanoona,Back of Stewarts,2023,Pasture – Annual Pasture,established_pasture,,sowing_date_not_applicable_established_pasture,16,16,16,2023-04-19,2023-11-18,1295.0,7.97,supported_separate_calendar_window
+Harden,kanoona,Far Manning,2022,Pasture – Annual Pasture,established_pasture,,sowing_date_not_applicable_established_pasture,16,14,14,2022-04-17,2022-11-25,2261.0,7.37,supported_separate_calendar_window
+Harden,kanoona,House,2022,Pasture – Annual Pasture,established_pasture,,sowing_date_not_applicable_established_pasture,17,14,14,2022-04-17,2022-11-25,705.0,8.97,supported_separate_calendar_window
+Harden,kanoona,House,2023,Pasture – Annual Pasture,established_pasture,,sowing_date_not_applicable_established_pasture,16,16,16,2023-04-19,2023-11-18,705.0,6.93,supported_separate_calendar_window
+Harden,kanoona,Pump Lane,2024,Pasture – Annual Pasture,established_pasture,,sowing_date_not_applicable_established_pasture,16,16,16,2024-04-11,2024-11-22,682.0,16.37,supported_separate_calendar_window
+Harden,kanoona,Pump Lane,2025,Pasture – Annual Pasture,established_pasture,,sowing_date_not_applicable_established_pasture,16,16,16,2025-04-03,2025-11-27,682.0,14.17,supported_separate_calendar_window
+Harden,kanoona,Pump Lane,2026,Pasture – Annual Pasture,established_pasture,,sowing_date_not_applicable_established_pasture,16,16,16,2026-04-20,2026-11-12,682.0,12.88,supported_separate_calendar_window
+Harden,kanoona,Stewarts,2022,Pasture – Annual Pasture,established_pasture,,sowing_date_not_applicable_established_pasture,16,14,14,2022-04-17,2022-11-25,1566.0,8.24,supported_separate_calendar_window
+Harden,kanoona,Stewarts,2023,Pasture – Annual Pasture,established_pasture,,sowing_date_not_applicable_established_pasture,16,16,16,2023-04-19,2023-11-18,1566.0,7.48,supported_separate_calendar_window
+Harden,kanoona,Copperbella Creek,2022,Pasture – Annual Pasture,sown_pasture,2022-03-12,recorded,16,13,13,2022-04-17,2022-11-25,1562.0,15.16,supported_separate_calendar_window
+Harden,kanoona,Little Hill,2022,Pasture – Annual Pasture,sown_pasture,2022-03-12,recorded,16,14,14,2022-04-17,2022-11-25,2598.0,10.98,supported_separate_calendar_window
+Harden,kanoona,Pump Lane,2022,Pasture – Annual Pasture,sown_pasture,2022-07-05,recorded,17,14,14,2022-04-17,2022-11-25,682.0,12.43,supported_separate_calendar_window
+Harden,kanoona,Pump Lane,2023,Pasture – Annual Pasture,sown_pasture,2023-03-25,recorded,16,16,16,2023-04-19,2023-11-18,682.0,14.1,supported_separate_calendar_window
+Harden,kanoona,Sheepyard,2022,Pasture – Annual Pasture,sown_pasture,2022-03-12,recorded,16,14,14,2022-04-17,2022-11-25,3783.0,15.21,supported_separate_calendar_window

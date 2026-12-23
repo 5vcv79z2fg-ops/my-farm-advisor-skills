@@ -1,0 +1,31 @@
+zone,farm_slug,farm_label,year,in_management_scope,workbook_rows,managed_physical_records,sown_crop_records,established_pasture_records,sown_pasture_records,managed_area_ha
+Lease country,brentwood,Brentwood,2022,False,2,0,0,0,0,0.0
+Lease country,brentwood,Brentwood,2023,False,2,0,0,0,0,0.0
+Lease country,brentwood,Brentwood,2024,True,2,2,2,0,0,649.3956
+Lease country,brentwood,Brentwood,2025,True,2,2,2,0,0,649.3956
+Lease country,brentwood,Brentwood,2026,True,2,2,2,0,0,649.3956
+Trungley Hall,caroleese,Caroleese,2022,True,5,5,5,0,0,351.5529
+Trungley Hall,caroleese,Caroleese,2023,True,5,5,5,0,0,351.5529
+Trungley Hall,caroleese,Caroleese,2024,True,5,5,5,0,0,351.5529
+Trungley Hall,caroleese,Caroleese,2025,True,5,5,5,0,0,351.5529
+Trungley Hall,caroleese,Caroleese,2026,True,5,5,5,0,0,351.5529
+Harden,kanoona,Kanoona,2022,True,19,19,11,4,4,384.9263
+Harden,kanoona,Kanoona,2023,True,19,19,15,3,1,384.9263
+Harden,kanoona,Kanoona,2024,True,19,19,18,1,0,384.9263
+Harden,kanoona,Kanoona,2025,True,19,16,15,1,0,386.1818
+Harden,kanoona,Kanoona,2026,True,19,16,15,1,0,386.1818
+Lease country,rio,Rio,2022,True,3,3,3,0,0,908.9691
+Lease country,rio,Rio,2023,True,3,3,3,0,0,908.9691
+Lease country,rio,Rio,2024,True,3,3,3,0,0,908.9691
+Lease country,rio,Rio,2025,True,3,3,3,0,0,908.9691
+Lease country,rio,Rio,2026,False,3,0,0,0,0,0.0
+Trungley Hall,tullokan,Tullokan / Dalkeith,2022,True,6,6,6,0,0,349.4604
+Trungley Hall,tullokan,Tullokan / Dalkeith,2023,True,6,6,6,0,0,349.4604
+Trungley Hall,tullokan,Tullokan / Dalkeith,2024,True,6,6,6,0,0,349.4604
+Trungley Hall,tullokan,Tullokan / Dalkeith,2025,True,6,6,6,0,0,349.4604
+Trungley Hall,tullokan,Tullokan / Dalkeith,2026,True,6,6,6,0,0,349.4604
+Lease country,woodlands,Woodlands,2022,False,1,0,0,0,0,0.0
+Lease country,woodlands,Woodlands,2023,False,1,0,0,0,0,0.0
+Lease country,woodlands,Woodlands,2024,False,1,0,0,0,0,0.0
+Lease country,woodlands,Woodlands,2025,True,1,1,1,0,0,326.8295
+Lease country,woodlands,Woodlands,2026,True,1,1,1,0,0,326.8295

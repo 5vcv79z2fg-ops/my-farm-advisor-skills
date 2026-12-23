@@ -1,0 +1,181 @@
+zone,farm_label,farm_slug,paddock,year,sowing_date,crop_workbook,variety,under_management,scope_status
+Lease country,Brentwood,brentwood,Brentwood North,2022,,,,False,out_of_management_scope
+Lease country,Brentwood,brentwood,Brentwood North,2023,,,,False,out_of_management_scope
+Lease country,Brentwood,brentwood,Brentwood North,2024,2024-05-03,Wheat,Calibre,True,managed_physical_record
+Lease country,Brentwood,brentwood,Brentwood North,2025,2025-05-20,Wheat,RockStar,True,managed_physical_record
+Lease country,Brentwood,brentwood,Brentwood North,2026,2026-04-22,Canola,44Y94CL,True,managed_physical_record
+Lease country,Brentwood,brentwood,Brentwood South,2022,,,,False,out_of_management_scope
+Lease country,Brentwood,brentwood,Brentwood South,2023,,,,False,out_of_management_scope
+Lease country,Brentwood,brentwood,Brentwood South,2024,2024-05-04,Wheat,Calibre,True,managed_physical_record
+Lease country,Brentwood,brentwood,Brentwood South,2025,2025-05-20,Wheat,RockStar,True,managed_physical_record
+Lease country,Brentwood,brentwood,Brentwood South,2026,2026-04-22,Canola,44Y94CL,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C1,2022,2022-06-29,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C1,2023,2023-05-24,Barley,La Trobe,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C1,2024,2024-04-20,Narrow Leaf Lupin,PBA Bateman,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C1,2025,2025-04-25,Canola,44Y94CL,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C1,2026,2026-05-13,Wheat,Sundancer,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C2,2022,2022-06-29,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C2,2023,2023-05-24,Barley,La Trobe,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C2,2024,2024-04-20,Narrow Leaf Lupin,PBA Bateman,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C2,2025,2025-04-25,Canola,44Y94CL,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C2,2026,2026-05-13,Wheat,Sundancer,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C3,2022,2022-06-29,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C3,2023,2023-05-24,Barley,La Trobe,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C3,2024,2024-04-20,Narrow Leaf Lupin,PBA Bateman,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C3,2025,2025-04-25,Canola,44Y94CL,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,C3,2026,2026-05-13,Wheat,Sundancer,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,North Gully,2022,2022-06-30,Narrow Leaf Lupin,PBA Bateman,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,North Gully,2023,2023-04-07,Canola,44Y30RR,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,North Gully,2024,2024-05-15,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,North Gully,2025,2025-04-24,Canola,44Y94CL,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,North Gully,2026,2026-05-12,Wheat,Sundancer,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,South Gully,2022,2022-06-30,Narrow Leaf Lupin,PBA Bateman,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,South Gully,2023,2023-04-07,Canola,44Y30RR,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,South Gully,2024,2024-05-15,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,South Gully,2025,2025-04-24,Canola,44Y94CL,True,managed_physical_record
+Trungley Hall,Caroleese,caroleese,South Gully,2026,2026-05-12,Wheat,Sundancer,True,managed_physical_record
+Harden,Kanoona,kanoona,Back of Stewarts,2022,,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Back of Stewarts,2023,,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Back of Stewarts,2024,2024-04-04,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Back of Stewarts,2025,2025-04-16,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Back of Stewarts,2026,2026-04-11,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Big Lucerne,2022,2022-05-19,Wheat,Hellfire,True,managed_physical_record
+Harden,Kanoona,kanoona,Big Lucerne,2023,2023-05-05,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Big Lucerne,2024,2024-05-22,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Big Lucerne,2025,2025-04-17,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Big Lucerne,2026,2026-04-14,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Big Rye,2022,2022-07-05,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Big Rye,2023,2023-04-28,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Big Rye,2024,2024-05-22,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Big Rye,2025,2025-04-17,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Big Rye,2026,2026-04-14,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Black Flat,2022,2022-05-21,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Black Flat,2023,2023-03-27,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Black Flat,2024,2024-04-04,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Black Flat,2025,2025-04-17,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Black Flat,2026,2026-04-11,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Copperbella,2022,2022-05-20,Wheat,Vixen,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Copperbella,2023,2023-05-05,Wheat,Vixen,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Copperbella,2024,2024-05-24,Canola,44Y30RR,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Copperbella,2025,2025-04-16,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Copperbella,2026,2026-04-12,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Copperbella Creek,2022,2022-03-12,Pasture,Annual Pasture,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Copperbella Creek,2023,2023-04-28,Canola,44Y30RR,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Copperbella Creek,2024,2024-05-24,Wheat,Vixen,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Copperbella Creek,2025,2025-04-16,Wheat,Illabo,True,merged_child_duplicate_not_counted
+Harden,Kanoona,kanoona,Copperbella Creek,2026,2026-04-12,Canola,PY525G,True,merged_child_duplicate_not_counted
+Harden,Kanoona,kanoona,Far Manning,2022,,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Far Manning,2023,2023-05-05,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Far Manning,2024,2024-05-24,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Far Manning,2025,2025-04-18,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Far Manning,2026,2026-04-13,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,First Manning,2022,2022-04-06,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,First Manning,2023,2023-04-04,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,First Manning,2024,2024-05-24,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,First Manning,2025,2025-04-18,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,First Manning,2026,2026-04-14,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Hayshed,2022,2022-05-21,Wheat,Vixen,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Hayshed,2023,2023-04-28,Canola,44Y30RR,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Hayshed,2024,2024-05-21,Wheat,Vixen,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Hayshed,2025,2025-04-16,Wheat,Illabo,True,merged_child_duplicate_not_counted
+Harden,Kanoona,kanoona,Hayshed,2026,2026-04-10,Canola,PY525G,True,merged_child_duplicate_not_counted
+Harden,Kanoona,kanoona,Hill 50,2022,2022-06-09,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Hill 50,2023,2023-04-28,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Hill 50,2024,2024-05-24,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Hill 50,2025,2025-04-21,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Hill 50,2026,2026-04-13,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Hill Tank,2022,2022-05-20,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Hill Tank,2023,2023-04-28,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Hill Tank,2024,2024-05-24,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Hill Tank,2025,2025-04-21,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Hill Tank,2026,2026-04-13,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,House,2022,,Pasture,Annual Pasture,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,House,2023,,Pasture,Annual Pasture,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,House,2024,2024-05-22,Canola,44Y30RR,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,House,2025,2025-04-17,Wheat,Illabo,True,merged_child_duplicate_not_counted
+Harden,Kanoona,kanoona,House,2026,2026-04-10,Canola,PY525G,True,merged_child_duplicate_not_counted
+Harden,Kanoona,kanoona,Lane Lucerne,2022,2022-04-05,Canola,44Y30RR,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Lane Lucerne,2023,2023-04-28,Wheat,Vixen,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Lane Lucerne,2024,2024-05-21,Canola,44Y30RR,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Lane Lucerne,2025,2025-04-16,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Lane Lucerne,2026,2026-04-10,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Little Hill,2022,2022-03-12,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Little Hill,2023,2023-04-28,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Little Hill,2024,2024-05-24,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Little Hill,2025,2025-04-21,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Little Hill,2026,2026-04-13,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Oat Paddock,2022,2022-05-21,Wheat,Vixen,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Oat Paddock,2023,2023-04-28,Canola,44Y30RR,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Oat Paddock,2024,2024-05-22,Wheat,Vixen,True,managed_physical_record_historical_split
+Harden,Kanoona,kanoona,Oat Paddock,2025,2025-04-17,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Oat Paddock,2026,2026-04-10,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Pump Lane,2022,2022-07-05,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Pump Lane,2023,2023-03-25,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Pump Lane,2024,,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Pump Lane,2025,,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Pump Lane,2026,,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Sheepyard,2022,2022-03-12,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Sheepyard,2023,2023-04-28,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Sheepyard,2024,2024-05-24,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Sheepyard,2025,2025-04-21,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Sheepyard,2026,2026-04-13,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Smiths,2022,2022-05-05,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Smiths,2023,2023-03-28,Wheat,Vixen,True,managed_physical_record
+Harden,Kanoona,kanoona,Smiths,2024,2024-04-05,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Smiths,2025,2025-04-16,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Smiths,2026,2026-04-11,Canola,PY525G,True,managed_physical_record
+Harden,Kanoona,kanoona,Stewarts,2022,,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Stewarts,2023,,Pasture,Annual Pasture,True,managed_physical_record
+Harden,Kanoona,kanoona,Stewarts,2024,2024-04-04,Canola,44Y30RR,True,managed_physical_record
+Harden,Kanoona,kanoona,Stewarts,2025,2025-04-16,Wheat,Illabo,True,managed_physical_record
+Harden,Kanoona,kanoona,Stewarts,2026,2026-04-11,Canola,PY525G,True,managed_physical_record
+Lease country,Rio,rio,Rio Chanel,2022,2022-07-10,Canola,44Y30RR,True,managed_physical_record
+Lease country,Rio,rio,Rio Chanel,2023,2023-06-04,Canola,44Y30RR,True,managed_physical_record
+Lease country,Rio,rio,Rio Chanel,2024,2024-05-10,Wheat,Vixen,True,managed_physical_record
+Lease country,Rio,rio,Rio Chanel,2025,2025-04-22,Wheat,Illabo,True,managed_physical_record
+Lease country,Rio,rio,Rio Chanel,2026,,,,False,out_of_management_scope
+Lease country,Rio,rio,Rio North,2022,2022-04-19,Narrow Leaf Lupin,PBA Bateman,True,managed_physical_record
+Lease country,Rio,rio,Rio North,2023,2023-06-02,Wheat,Vixen,True,managed_physical_record
+Lease country,Rio,rio,Rio North,2024,2024-05-29,Barley,La Trobe,True,managed_physical_record
+Lease country,Rio,rio,Rio North,2025,2025-04-24,Wheat,Illabo,True,managed_physical_record
+Lease country,Rio,rio,Rio North,2026,,,,False,out_of_management_scope
+Lease country,Rio,rio,Rio South,2022,2022-07-10,Canola,44Y30RR,True,managed_physical_record
+Lease country,Rio,rio,Rio South,2023,2023-04-14,Canola,44Y30RR,True,managed_physical_record
+Lease country,Rio,rio,Rio South,2024,2024-05-10,Wheat,Vixen,True,managed_physical_record
+Lease country,Rio,rio,Rio South,2025,2025-04-22,Wheat,Illabo,True,managed_physical_record
+Lease country,Rio,rio,Rio South,2026,,,,False,out_of_management_scope
+Trungley Hall,Tullokan / Dalkeith,tullokan,D1,2022,2022-07-10,Canola,44Y30RR,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,D1,2023,2023-05-30,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,D1,2024,2024-05-17,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,D1,2025,2025-06-04,Barley,Minotaur,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,D1,2026,2026-04-30,Faba Bean,PBA Samira,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T1,2022,2022-04-26,Canola,44Y30RR,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T1,2023,2023-05-30,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T1,2024,2024-05-16,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T1,2025,2025-04-26,Canola,44Y94CL,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T1,2026,2026-05-09,Wheat,Sundancer,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T2,2022,2022-04-25,Canola,44Y30RR,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T2,2023,2023-05-30,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T2,2024,2024-05-16,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T2,2025,2025-04-26,Canola,44Y94CL,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T2,2026,2026-05-09,Wheat,Sundancer,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T3,2022,2022-04-26,Canola,44Y30RR,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T3,2023,2023-05-30,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T3,2024,2024-05-16,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T3,2025,2025-04-26,Canola,44Y94CL,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T3,2026,2026-05-09,Wheat,Sundancer,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T4,2022,2022-07-01,Wheat,Scepter,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T4,2023,2023-04-28,Canola,44Y30RR,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T4,2024,2024-05-17,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T4,2025,2025-06-05,Barley,Minotaur,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T4,2026,2026-05-01,Faba Bean,PBA Samira,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T5,2022,2022-07-01,Wheat,Scepter,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T5,2023,2023-04-28,Canola,44Y30RR,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T5,2024,2024-05-17,Wheat,Vixen,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T5,2025,2025-06-05,Barley,Minotaur,True,managed_physical_record
+Trungley Hall,Tullokan / Dalkeith,tullokan,T5,2026,2026-05-01,Faba Bean,PBA Samira,True,managed_physical_record
+Lease country,Woodlands,woodlands,Woodlands,2022,,,,False,out_of_management_scope
+Lease country,Woodlands,woodlands,Woodlands,2023,,,,False,out_of_management_scope
+Lease country,Woodlands,woodlands,Woodlands,2024,,,,False,out_of_management_scope
+Lease country,Woodlands,woodlands,Woodlands,2025,2025-05-08,Narrow Leaf Lupin,PBA Bateman,True,managed_physical_record
+Lease country,Woodlands,woodlands,Woodlands,2026,2026-04-24,Canola,44Y94CL,True,managed_physical_record

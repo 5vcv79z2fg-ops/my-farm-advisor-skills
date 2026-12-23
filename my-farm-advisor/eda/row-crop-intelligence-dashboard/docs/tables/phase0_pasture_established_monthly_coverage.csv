@@ -1,0 +1,81 @@
+zone,farm_slug,paddock,year,month,scenes_audited,valid_base_obs,valid_hvvi_obs,status
+Harden,kanoona,Back of Stewarts,2022,4,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2022,5,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2022,6,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2022,7,2,1,1,insufficient_observations
+Harden,kanoona,Back of Stewarts,2022,8,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2022,9,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2022,10,2,1,1,insufficient_observations
+Harden,kanoona,Back of Stewarts,2022,11,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2023,4,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2023,5,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2023,6,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2023,7,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2023,8,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2023,9,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2023,10,2,2,2,insufficient_observations
+Harden,kanoona,Back of Stewarts,2023,11,2,2,2,insufficient_observations
+Harden,kanoona,Far Manning,2022,4,2,2,2,insufficient_observations
+Harden,kanoona,Far Manning,2022,5,2,2,2,insufficient_observations
+Harden,kanoona,Far Manning,2022,6,2,2,2,insufficient_observations
+Harden,kanoona,Far Manning,2022,7,2,1,1,insufficient_observations
+Harden,kanoona,Far Manning,2022,8,2,2,2,insufficient_observations
+Harden,kanoona,Far Manning,2022,9,2,2,2,insufficient_observations
+Harden,kanoona,Far Manning,2022,10,2,1,1,insufficient_observations
+Harden,kanoona,Far Manning,2022,11,2,2,2,insufficient_observations
+Harden,kanoona,House,2022,4,2,2,2,insufficient_observations
+Harden,kanoona,House,2022,5,2,2,2,insufficient_observations
+Harden,kanoona,House,2022,6,2,2,2,insufficient_observations
+Harden,kanoona,House,2022,7,2,1,1,insufficient_observations
+Harden,kanoona,House,2022,8,2,2,2,insufficient_observations
+Harden,kanoona,House,2022,9,2,2,2,insufficient_observations
+Harden,kanoona,House,2022,10,3,1,1,insufficient_observations
+Harden,kanoona,House,2022,11,2,2,2,insufficient_observations
+Harden,kanoona,House,2023,4,2,2,2,insufficient_observations
+Harden,kanoona,House,2023,5,2,2,2,insufficient_observations
+Harden,kanoona,House,2023,6,2,2,2,insufficient_observations
+Harden,kanoona,House,2023,7,2,2,2,insufficient_observations
+Harden,kanoona,House,2023,8,2,2,2,insufficient_observations
+Harden,kanoona,House,2023,9,2,2,2,insufficient_observations
+Harden,kanoona,House,2023,10,2,2,2,insufficient_observations
+Harden,kanoona,House,2023,11,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2024,4,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2024,5,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2024,6,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2024,7,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2024,8,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2024,9,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2024,10,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2024,11,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2025,4,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2025,5,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2025,6,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2025,7,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2025,8,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2025,9,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2025,10,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2025,11,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2026,4,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2026,5,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2026,6,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2026,7,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2026,8,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2026,9,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2026,10,2,2,2,insufficient_observations
+Harden,kanoona,Pump Lane,2026,11,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2022,4,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2022,5,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2022,6,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2022,7,2,1,1,insufficient_observations
+Harden,kanoona,Stewarts,2022,8,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2022,9,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2022,10,2,1,1,insufficient_observations
+Harden,kanoona,Stewarts,2022,11,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2023,4,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2023,5,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2023,6,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2023,7,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2023,8,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2023,9,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2023,10,2,2,2,insufficient_observations
+Harden,kanoona,Stewarts,2023,11,2,2,2,insufficient_observations
