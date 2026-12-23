@@ -1,0 +1,4 @@
+das_band,das_start,das_end,field_years_total,n_ge1_hvvi_obs,n_ge2_hvvi_obs,n_ge3_hvvi_obs,computed_field_years,insufficient_observations_field_years,no_observations_field_years,pct_computed,pct_insufficient,pct_no_observations,total_base_valid_observations,total_hvvi_observations,mean_hvvi_obs_per_field_year,median_hvvi_obs_per_field_year,max_hvvi_obs_per_field_year,min_required_hvvi_observations
+0-59,0,59,149,149,135,121,121,28,0,81.2,18.8,0.0,492,475,3.19,3.0,5,3
+60-119,60,119,149,149,149,140,140,9,0,94.0,6.0,0.0,572,572,3.84,4.0,5,3
+120-179,120,179,149,145,133,127,127,18,4,85.2,12.1,2.7,574,574,3.85,4.0,6,3

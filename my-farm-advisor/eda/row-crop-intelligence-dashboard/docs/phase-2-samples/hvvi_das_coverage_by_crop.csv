@@ -1,0 +1,16 @@
+das_band,crop_history,das_start,das_end,field_years_total,n_ge1_hvvi_obs,n_ge2_hvvi_obs,n_ge3_hvvi_obs,computed_field_years,insufficient_observations_field_years,no_observations_field_years,pct_computed,pct_insufficient,pct_no_observations,total_base_valid_observations,total_hvvi_observations,mean_hvvi_obs_per_field_year,median_hvvi_obs_per_field_year,max_hvvi_obs_per_field_year,min_required_hvvi_observations
+0-59,Barley,0,59,7,7,6,6,6,1,0,85.7,14.3,0.0,21,21,3.0,3.0,4,3
+0-59,Canola,0,59,59,59,57,47,47,12,0,79.7,20.3,0.0,195,190,3.22,3.0,5,3
+0-59,Faba Bean,0,59,3,3,3,3,3,0,0,100.0,0.0,0.0,12,12,4.0,4.0,4,3
+0-59,Narrow Leaf Lupin,0,59,7,7,7,6,6,1,0,85.7,14.3,0.0,21,20,2.86,3.0,3,3
+0-59,Wheat,0,59,73,73,62,59,59,14,0,80.8,19.2,0.0,243,232,3.18,3.0,5,3
+60-119,Barley,60,119,7,7,7,7,7,0,0,100.0,0.0,0.0,29,29,4.14,4.0,5,3
+60-119,Canola,60,119,59,59,59,57,57,2,0,96.6,3.4,0.0,234,234,3.97,4.0,5,3
+60-119,Faba Bean,60,119,3,3,3,3,3,0,0,100.0,0.0,0.0,9,9,3.0,3.0,3,3
+60-119,Narrow Leaf Lupin,60,119,7,7,7,4,4,3,0,57.1,42.9,0.0,22,22,3.14,4.0,4,3
+60-119,Wheat,60,119,73,73,73,69,69,4,0,94.5,5.5,0.0,278,278,3.81,4.0,5,3
+120-179,Barley,120,179,7,7,7,7,7,0,0,100.0,0.0,0.0,27,27,3.86,4.0,4,3
+120-179,Canola,120,179,59,56,55,54,54,2,3,91.5,3.4,5.1,232,232,3.93,4.0,6,3
+120-179,Faba Bean,120,179,3,3,3,3,3,0,0,100.0,0.0,0.0,15,15,5.0,5.0,5,3
+120-179,Narrow Leaf Lupin,120,179,7,6,5,5,5,1,1,71.4,14.3,14.3,27,27,3.86,5.0,6,3
+120-179,Wheat,120,179,73,73,63,58,58,15,0,79.5,20.5,0.0,273,273,3.74,4.0,6,3
