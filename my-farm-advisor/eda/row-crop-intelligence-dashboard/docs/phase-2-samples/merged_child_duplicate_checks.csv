@@ -1,0 +1,7 @@
+year,child_paddock,parent_paddock,same_crop_variety_sowing_date_as_parent,crop_workbook,variety,sowing_date,handling
+2025,Copperbella Creek,Copperbella,True,Wheat,Illabo,2025-04-16,duplicate_not_counted_as_field_year
+2026,Copperbella Creek,Copperbella,True,Canola,PY525G,2026-04-12,duplicate_not_counted_as_field_year
+2025,Hayshed,Lane Lucerne,True,Wheat,Illabo,2025-04-16,duplicate_not_counted_as_field_year
+2026,Hayshed,Lane Lucerne,True,Canola,PY525G,2026-04-10,duplicate_not_counted_as_field_year
+2025,House,Oat Paddock,True,Wheat,Illabo,2025-04-17,duplicate_not_counted_as_field_year
+2026,House,Oat Paddock,True,Canola,PY525G,2026-04-10,duplicate_not_counted_as_field_year

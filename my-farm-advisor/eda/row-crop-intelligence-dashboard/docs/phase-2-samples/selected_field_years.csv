@@ -1,0 +1,5 @@
+farm_slug,farm_label,year,paddock,crop_history,variety,sowing_date,pasture_class,boundary_source,unit_key,runtime_field_id,rationale
+kanoona,Kanoona,2025,Copperbella,Wheat,Illabo,2025-04-16,sown_crop,runtime_boundary,1153771,1153771,Merged runtime geometry (2025); all three 60-day bands computed
+kanoona,Kanoona,2022,Copperbella,Wheat,Vixen,2022-05-20,sown_crop,assignment2_shapefile_2022,kanoona:historical:Copperbella,1153771,"Historical geometry (2022); 0-59 and 60-119 computed, 120-179 insufficient (n=1)"
+kanoona,Kanoona,2023,Hayshed,Canola,44Y30RR,2023-04-28,sown_crop,assignment2_shapefile_2023,kanoona:historical:Hayshed,1153777,Historical split-child geometry (2023); all three bands computed
+rio,Rio,2022,Rio Chanel,Canola,44Y30RR,2022-07-10,sown_crop,assignment2_shapefile_2022,1169659,1169659,Canola field-year; 120-179 has no observations (no_observations)

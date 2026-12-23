@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>__TITLE__</title>
+<style>
+__DASHBOARD_CSS__
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="sticky-top">
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand-block">
+        <p class="eyebrow">Farm dashboard</p>
+        <h1>__PAGE_HEADING__</h1>
+      </div>
+      <div class="header-controls">
+        <label class="inline-control" for="farm-select">Farm
+          <select id="farm-select" aria-label="Select farm"></select>
+        </label>
+        <label class="inline-control" for="season-select">Season
+          <select id="season-select" aria-label="Select season"></select>
+        </label>
+      </div>
+    </div>
+  </header>
+  <nav class="section-nav" aria-label="Dashboard sections">
+    <button type="button" class="nav-button active" data-target="section-overview" aria-current="page">Overview</button>
+    <button type="button" class="nav-button" data-target="section-history">Crop History</button>
+    <button type="button" class="nav-button" data-target="section-vegetation">Crop Development</button>
+    <button type="button" class="nav-button" data-target="section-climate">Climate &amp; Landscape</button>
+    <button type="button" class="nav-button" data-target="section-intelligence">Farm Insights</button>
+  </nav>
+</div>
+
+<main id="main" tabindex="-1">
+  <div id="global-notes" class="callout-stack" aria-live="polite"></div>
+
+  <section id="section-overview" class="dashboard-section active" aria-labelledby="heading-overview">
+    <div class="section-heading">
+      <h2 id="heading-overview">Your farm at a glance</h2>
+      <p class="section-intro">Explore cropping history, seasonal conditions and paddock development.</p>
+    </div>
+    <div id="overview-scope-note" class="callout-stack"></div>
+    <div id="overview-kpis" class="kpi-grid" aria-label="Farm overview totals"></div>
+    <div class="overview-top-grid">
+      <div class="chart-card">
+        <div class="card-head">
+          <h3>Crop mix</h3>
+          <span class="chart-caption" id="crop-mix-caption">Share of cropped area</span>
+        </div>
+        <div id="chart-crop-mix" class="plot-container donut-container" role="img" aria-label="Crop mix donut chart showing crop area and percentage, excluding pasture"></div>
+        <p id="crop-mix-note" class="chart-note"></p>
+      </div>
+      <div class="chart-card">
+        <div class="card-head">
+          <h3>Annual crop area</h3>
+          <span class="chart-caption">Crop area by season</span>
+        </div>
+        <div id="chart-crop-area-year" class="plot-container" role="img" aria-label="Stacked bar chart of crop area by season in hectares using solid crop colours; select a season bar to switch the dashboard season"></div>
+        <p class="chart-note">Bars show recorded crop area in hectares by season. Select a bar to switch the dashboard season. Pasture is shown in Crop history.</p>
+      </div>
+    </div>
+    <div class="overview-map-card">
+      <div class="card-head">
+        <h3>Farm maps</h3>
+        <span class="chart-caption" id="overview-map-caption">Hover a paddock for paddock, area, crop, variety and sowing date</span>
+      </div>
+      <div id="overview-map-legend" class="crop-legend" aria-label="Crop colour legend"></div>
+      <div id="overview-map-absence" class="callout info-callout" hidden></div>
+      <div id="overview-map-host" class="overview-map-host"></div>
+    </div>
+  </section>
+
+  <section id="section-history" class="dashboard-section" aria-labelledby="heading-history" hidden>
+    <div class="section-heading">
+      <h2 id="heading-history">Crop history</h2>
+      <p class="section-intro">Explore how cropping has changed across seasons and paddocks.</p>
+    </div>
+    <div class="control-panel history-controls-panel">
+      <div class="controls-row" id="history-controls">
+        <label for="history-farm">Farm <select id="history-farm"></select></label>
+        <label for="history-year-from">From season <select id="history-year-from"></select></label>
+        <label for="history-year-to">To season <select id="history-year-to"></select></label>
+      </div>
+    </div>
+    <div class="chart-card">
+      <div class="card-head">
+        <h3>Crop area by season</h3>
+        <span class="chart-caption" id="history-area-caption">Managed area including pasture</span>
+      </div>
+      <div class="controls-row history-area-mode-row">
+        <label for="history-area-mode">Show area as <select id="history-area-mode">
+          <option value="ha">Hectares</option>
+          <option value="pct">Percentage</option>
+        </select></label>
+      </div>
+      <div id="chart-history-area" class="plot-container" role="img" aria-label="Stacked bar chart of crop area by season with solid crop colours"></div>
+      <p id="history-area-note" class="chart-note">Includes pasture where managed. Percentages use total managed area for the season.</p>
+    </div>
+    <div class="chart-card">
+      <div class="card-head">
+        <h3>Rotation timeline</h3>
+        <span class="chart-caption">Paddock cropping by season · neutral alphabetical order</span>
+      </div>
+      <div class="timeline-toolbar">
+        <div id="rotation-timeline-legend" class="crop-legend" aria-label="Rotation timeline crop colours"></div>
+        <button type="button" id="rotation-reset" class="secondary-button small-button">Reset crops</button>
+      </div>
+      <div id="rotation-timeline-wrap" class="timeline-scroll"></div>
+      <p class="chart-note">Each cell shows the recorded crop and variety for a paddock in one season. Click a crop in the legend to hide or restore its colour; hidden crops stay in place as neutral cells so they are not mistaken for missing records. <span class="boundary-symbol" aria-hidden="true">◌</span> marks where a paddock's mapped boundary changed from the previous season, so area differences may reflect mapping updates.</p>
+    </div>
+    <div class="chart-card">
+      <div class="card-head">
+        <h3>Historical sowing calendar</h3>
+        <span class="chart-caption">Recorded paddock sowing dates by day and month across all years</span>
+      </div>
+      <div class="controls-row calendar-controls">
+        <label for="sowing-mode">Show by <select id="sowing-mode">
+          <option value="crop">Crop</option>
+          <option value="variety">Variety</option>
+        </select></label>
+      </div>
+      <div id="chart-history-sowing" class="plot-container tall-container" role="img" aria-label="Horizontal dot plot of recorded paddock sowing dates on a calendar day axis by crop or variety"></div>
+      <p class="chart-note">Each dot is an actual recorded paddock sowing date in the selected seasons. All years share a calendar day-and-month axis. These are historical records, not a recommended or optimal sowing window.</p>
+    </div>
+    <details class="disclosure" id="history-records-disclosure">
+      <summary>Paddock records</summary>
+      <div class="disclosure-body">
+        <div class="controls-row records-controls">
+          <label for="history-search">Search <input type="search" id="history-search" placeholder="Search farm, paddock, crop or variety"></label>
+          <label for="history-crop-filter">Crop <select id="history-crop-filter"></select></label>
+          <span id="history-records-count" class="chart-caption"></span>
+        </div>
+        <div id="history-table-wrap" class="table-scroll"></div>
+      </div>
+    </details>
+  </section>
+
+  <section id="section-vegetation" class="dashboard-section" aria-labelledby="heading-vegetation" hidden>
+    <div class="section-heading">
+      <h2 id="heading-vegetation">Crop development</h2>
+      <p class="section-intro">Follow vegetation development and explore variation within your paddocks.</p>
+    </div>
+    <div class="chart-card" id="ndvi-card">
+      <div class="card-head">
+        <div>
+          <h3>Vegetation development (NDVI)
+            <span class="info-tip" tabindex="0" role="img" aria-label="NDVI is an indicator of vegetation greenness. Higher values indicate greener, denser vegetation.">i<span class="tip-bubble">NDVI is an indicator of vegetation greenness. Higher values indicate greener, denser vegetation.</span></span>
+          </h3>
+          <span class="chart-caption" id="ndvi-scope-caption"></span>
+        </div>
+      </div>
+      <div class="controls-row veg-controls" id="ndvi-controls">
+        <label for="ndvi-farm">Farm <select id="ndvi-farm"></select></label>
+        <label for="ndvi-season">Season <select id="ndvi-season"></select></label>
+        <label for="ndvi-crop">Crop <select id="ndvi-crop"></select></label>
+        <label for="ndvi-paddock">Paddock <select id="ndvi-paddock"></select></label>
+        <label for="ndvi-paddock-2">Compare paddock 2 <select id="ndvi-paddock-2"></select></label>
+        <label for="ndvi-paddock-3">Compare paddock 3 <select id="ndvi-paddock-3"></select></label>
+      </div>
+      <div id="ndvi-note" class="callout info-callout" hidden></div>
+      <div id="chart-ndvi-series" class="plot-container tall-container" role="img" aria-label="Vegetation development NDVI chart for up to three paddocks on actual satellite observation dates"></div>
+      <p class="chart-note">Actual satellite observation dates for the selected paddocks. Lines connect observations up to 30 days apart and break across longer or excluded gaps.</p>
+    </div>
+    <div class="chart-card" id="hvvi-card">
+      <div class="card-head">
+        <div>
+          <h3>Within-paddock variability (HVVI)</h3>
+          <span class="chart-caption" id="hvvi-scope-caption"></span>
+        </div>
+      </div>
+      <div class="controls-row hvvi-controls" id="hvvi-controls">
+        <label for="hvvi-farm">Farm <select id="hvvi-farm"></select></label>
+        <label for="hvvi-season">Season <select id="hvvi-season"></select></label>
+        <label for="hvvi-crop">Crop <select id="hvvi-crop"></select></label>
+        <label for="hvvi-band">Time window <select id="hvvi-band">
+          <option value="0-59">0–59 days after sowing</option>
+          <option value="60-119">60–119 days after sowing</option>
+          <option value="120-179">120–179 days after sowing</option>
+        </select></label>
+      </div>
+      <div id="hvvi-availability" class="callout info-callout" hidden></div>
+      <div class="two-column hvvi-visuals">
+        <div class="chart-panel-inner">
+          <h4>Paddock map</h4>
+          <div id="chart-paddock-map" class="farm-map-host" role="region" aria-label="Paddock maps showing within-paddock variability by selected crop and time window, one panel per farm with a shared scale and unavailable paddocks shown separately"></div>
+          <div id="hvvi-map-legend" class="legend-key numeric-legend" aria-label="HVVI map legend"></div>
+        </div>
+        <div class="chart-panel-inner">
+          <h4>Paddock comparison</h4>
+          <div id="chart-paddock-dot" class="plot-container" role="img" aria-label="Dot plot of paddock HVVI in neutral alphabetical order with Q1 to Q3 range bars"></div>
+        </div>
+      </div>
+      <div class="table-card inner-table-card">
+        <div class="card-head">
+          <h3>Paddock records</h3>
+          <span class="chart-caption">All paddocks in the selected crop and season are listed</span>
+        </div>
+        <div id="paddock-table-wrap" class="table-scroll paddock-table-wrap"></div>
+      </div>
+      <div class="callout info-callout" id="hvvi-interpretation">HVVI measures variation in vegetation greenness within a paddock. Greater variability does not necessarily mean poorer crop health.</div>
+    </div>
+  </section>
+
+  <section id="section-climate" class="dashboard-section" aria-labelledby="heading-climate" hidden>
+    <div class="section-heading">
+      <h2 id="heading-climate">Climate &amp; landscape</h2>
+      <p class="section-intro">Explore the seasonal conditions and landscape characteristics of your farm.</p>
+    </div>
+
+    <section class="climate-block" aria-labelledby="climate-weather-heading">
+      <div class="subsection-head">
+        <h3 id="climate-weather-heading">Seasonal weather</h3>
+        <p class="subsection-intro">Farm-level rainfall and temperature for the selected season.</p>
+      </div>
+      <div class="control-panel">
+        <div class="controls-row" id="climate-controls">
+          <label for="climate-farm">Farm <select id="climate-farm"></select></label>
+          <label for="climate-season">Season <select id="climate-season"></select></label>
+          <label for="climate-period">Period <select id="climate-period">
+            <option value="growing_season_apr_nov">Growing season (Apr–Nov)</option>
+            <option value="calendar_year">Calendar year (Jan–Dec)</option>
+          </select></label>
+        </div>
+      </div>
+      <div id="climate-summary" class="callout-stack"></div>
+      <div class="chart-card">
+        <div class="card-head">
+          <h3 id="climate-rain-title">Growing-season rainfall by year</h3>
+          <span class="chart-caption" id="climate-rain-caption"></span>
+        </div>
+        <div id="chart-climate-rain" class="plot-container" role="img" aria-label="Bar chart of farm-level growing-season rainfall by year"></div>
+        <p id="climate-rain-note" class="chart-note"></p>
+      </div>
+      <div class="two-column">
+        <div class="chart-card">
+          <div class="card-head">
+            <h3>Monthly rainfall</h3>
+            <span class="chart-caption" id="climate-monthly-rain-caption"></span>
+          </div>
+          <div id="chart-climate-monthly-rain" class="plot-container" role="img" aria-label="Monthly rainfall bar chart for the selected farm and season"></div>
+          <p id="climate-monthly-note" class="chart-note"></p>
+        </div>
+        <div class="chart-card">
+          <div class="card-head">
+            <h3>Monthly temperature</h3>
+            <span class="chart-caption" id="climate-monthly-temp-caption"></span>
+          </div>
+          <div id="chart-climate-monthly-temp" class="plot-container" role="img" aria-label="Monthly average temperature chart for the selected farm and season"></div>
+          <p class="chart-note">Average monthly temperature in °C for the selected farm and season.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="climate-block" aria-labelledby="climate-linked-heading">
+      <div class="subsection-head">
+        <h3 id="climate-linked-heading">Field-season conditions</h3>
+        <p class="subsection-intro">Follow paddock vegetation alongside daily rainfall, temperature and accumulated heat for the same farm and season.</p>
+      </div>
+      <div class="chart-card">
+        <div class="card-head">
+          <div>
+            <h3>Field-season weather and vegetation</h3>
+            <span class="chart-caption" id="climate-linked-caption"></span>
+          </div>
+        </div>
+        <div class="controls-row calendar-controls">
+          <label for="climate-ndvi-field">Paddock <select id="climate-ndvi-field"></select></label>
+        </div>
+        <div id="climate-linked-note" class="callout info-callout" hidden></div>
+        <div id="chart-climate-ndvi-rain" class="plot-container climate-linked-container" role="img" aria-label="Four stacked panels sharing a calendar date axis: paddock NDVI, daily and cumulative rainfall, daily temperature, and cumulative growing degree days from recorded sowing"></div>
+        <p class="chart-note">All four panels use the same farm and season on a shared calendar axis. Rainfall and temperature are farm-level context and do not imply that rainfall caused the observed vegetation pattern.</p>
+        <p id="climate-field-season-note" class="chart-note"></p>
+      </div>
+    </section>
+
+    <section class="climate-block" aria-labelledby="climate-soil-heading">
+      <div class="subsection-head">
+        <h3 id="climate-soil-heading">Soil and terrain</h3>
+        <p class="subsection-intro">Explore mapped soil depth profiles and paddock soil estimates.</p>
+      </div>
+      <div class="chart-card">
+        <div class="card-head">
+          <h3 id="soil-property-title">Soil depth profiles</h3>
+          <span class="chart-caption">Discrete depth intervals</span>
+        </div>
+        <div class="controls-row" id="soil-controls">
+          <label for="soil-property-select">Soil property <select id="soil-property-select"></select></label>
+          <label for="soil-depth-farm">Farm <select id="soil-depth-farm"></select></label>
+          <label for="soil-depth-paddock">Paddock <select id="soil-depth-paddock"></select></label>
+        </div>
+        <div class="two-column">
+          <div class="chart-panel-inner">
+            <h4 id="soil-farm-title">Farm summary — average of paddock estimates, not area-weighted</h4>
+            <div id="chart-soil-depth-farm" class="plot-container" role="img" aria-label="Depth profile bar chart for the farm summary average of paddock estimates"></div>
+            <p id="soil-farm-summary" class="chart-note"></p>
+          </div>
+          <div class="chart-panel-inner">
+            <h4 id="soil-paddock-title">Selected paddock profile</h4>
+            <div id="chart-soil-depth-paddock" class="plot-container" role="img" aria-label="Depth profile bar chart for the selected paddock soil estimate"></div>
+            <p id="soil-paddock-summary" class="chart-note"></p>
+          </div>
+        </div>
+        <p class="chart-note">Mapped soil estimates provide general guidance and should be checked against soil sampling.</p>
+      </div>
+      <div class="chart-card">
+        <div class="card-head">
+          <h3 id="soil-map-title">Mapped paddock soil estimates</h3>
+          <span class="chart-caption" id="soil-map-caption">0–30 cm paddock estimates</span>
+        </div>
+        <div id="chart-soil-map" class="farm-map-host" role="region" aria-label="Paddock maps coloured by mapped 0 to 30 cm soil estimate for the selected property and farm, one panel per farm with a shared scale"></div>
+        <div id="soil-map-legend" class="legend-key numeric-legend" aria-label="Soil estimate map legend"></div>
+        <p id="soil-map-compatibility" class="chart-note"></p>
+        <p class="chart-note">Terrain and soil maps are approximate and should not be used to diagnose drainage or erosion.</p>
+      </div>
+    </section>
+  </section>
+
+  <section id="section-intelligence" class="dashboard-section" aria-labelledby="heading-intelligence" hidden>
+    <div class="section-heading">
+      <h2 id="heading-intelligence">Farm insights</h2>
+      <p class="section-intro">What your farm records reveal and what to investigate next.</p>
+    </div>
+    <div id="insights-scope" class="insights-scope"></div>
+    <div id="insights-wrap" class="insights-wrap"></div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Row Crop Intelligence Dashboard</p>
+</footer>
+
+<script type="application/json" id="dashboard-payload">__PAYLOAD_JSON__</script>
+__PLOTLY_LICENSE_COMMENT__
+<script>
+__PLOTLY_JS__
+</script>
+<script>
+__DASHBOARD_CORE_JS__
+</script>
+<script>
+__DASHBOARD_APP_JS__
+</script>
+</body>
+</html>

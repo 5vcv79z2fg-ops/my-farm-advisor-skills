@@ -1,0 +1,13 @@
+check_type,label,n_fields,measured_area_ha,comparison_area_ha,difference_ha,note
+managed_season_area,2022,33,1994.91,,,measured geometry in EPSG:3577; out-of-management farms excluded
+managed_season_area,2023,33,1994.91,,,measured geometry in EPSG:3577; out-of-management farms excluded
+managed_season_area,2024,35,2644.3,,,measured geometry in EPSG:3577; out-of-management farms excluded
+managed_season_area,2025,33,2972.39,,,measured geometry in EPSG:3577; out-of-management farms excluded
+managed_season_area,2026,30,2063.42,,,measured geometry in EPSG:3577; out-of-management farms excluded
+shapefile_area_attribute,AU shapefile 2022,33,1994.9,1928.5,66.4,shapefile has 33 fields; text area attribute differs from measured EPSG:3577 geometry (max single-field abs diff 92.12 ha)
+shapefile_area_attribute,AU shapefile 2023,33,1994.9,1928.5,66.4,shapefile has 33 fields; text area attribute differs from measured EPSG:3577 geometry (max single-field abs diff 92.12 ha)
+shapefile_area_attribute,AU shapefile 2024,35,2644.3,2577.9,66.4,shapefile has 35 fields; text area attribute differs from measured EPSG:3577 geometry (max single-field abs diff 92.12 ha)
+shapefile_area_attribute,AU shapefile 2025,32,2965.4,2898.5,66.9,shapefile has 32 fields; text area attribute differs from measured EPSG:3577 geometry (max single-field abs diff 92.12 ha)
+merge_geometry_change,Copperbella (2025-26 merged) vs 2022-24 Copperbella + Copperbella Creek,2,30.34,29.38,0.97,use historical child geometries for 2022-2024 and merged runtime geometry for 2025-2026; count area once
+merge_geometry_change,Lane Lucerne (2025-26 merged) vs 2022-24 Lane Lucerne + Hayshed,2,32.01,32.0,0.01,use historical child geometries for 2022-2024 and merged runtime geometry for 2025-2026; count area once
+merge_geometry_change,Oat Paddock (2025-26 merged) vs 2022-24 Oat Paddock + House,2,20.31,20.03,0.28,use historical child geometries for 2022-2024 and merged runtime geometry for 2025-2026; count area once

@@ -1,0 +1,5 @@
+rule,definition,observations_retained,observations_removed,min_valid_px,median_cv_pct,max_cv_pct,note
+all_managed_field_scene_records,all manifest scenes for 164 managed physical field-years,2611,0,0,,,includes scenes masked by clouds/shadow or with no valid polygon pixels
+valid_fraction_ge_0.5,n_valid_px / expected_polygon_px >= 0.5,2453,158,356,13.4,530.9,SCL cloud/shadow masking retained; 68 of removed scenes have zero valid pixels
+base_valid,valid_fraction >= 0.5 AND n_valid_px >= 250,2453,158,356,13.4,530.9,pixel floor is non-binding in current data (all base-valid observations >= 356 px)
+hvvi_eligible,base_valid AND ndvi_mean >= 0.1,2422,189,356,13.3,72.1,189 removed relative to all records = 158 base-invalid + 31 base-valid near-bare/low-green observations that otherwise produced CV outliers up to 530.9%

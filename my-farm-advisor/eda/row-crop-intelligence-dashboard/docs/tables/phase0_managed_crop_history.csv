@@ -1,0 +1,165 @@
+farm_slug,farm_label,zone,year,paddock,unit_key,area_ha,crop_history,crop_workbook,variety,sowing_date,sowing_date_status,pasture_class,das_hvvi_eligible,das_hvvi_exclusion_reason,boundary_source
+brentwood,Brentwood,Lease country,2024,Brentwood North,1559361,170.8331,Wheat,Wheat,Calibre,2024-05-03,recorded,sown_crop,true,,assignment2_shapefile_2024
+brentwood,Brentwood,Lease country,2025,Brentwood North,1559361,170.8331,Wheat,Wheat,RockStar,2025-05-20,recorded,sown_crop,true,,runtime_boundary
+brentwood,Brentwood,Lease country,2026,Brentwood North,1559361,170.8331,Canola,Canola,44Y94CL,2026-04-22,recorded,sown_crop,true,,runtime_boundary
+brentwood,Brentwood,Lease country,2024,Brentwood South,1559360,478.5625,Wheat,Wheat,Calibre,2024-05-04,recorded,sown_crop,true,,assignment2_shapefile_2024
+brentwood,Brentwood,Lease country,2025,Brentwood South,1559360,478.5625,Wheat,Wheat,RockStar,2025-05-20,recorded,sown_crop,true,,runtime_boundary
+brentwood,Brentwood,Lease country,2026,Brentwood South,1559360,478.5625,Canola,Canola,44Y94CL,2026-04-22,recorded,sown_crop,true,,runtime_boundary
+caroleese,Caroleese,Trungley Hall,2022,C1,1153803,57.5855,Wheat,Wheat,Vixen,2022-06-29,recorded,sown_crop,true,,assignment2_shapefile_2022
+caroleese,Caroleese,Trungley Hall,2023,C1,1153803,57.5855,Barley,Barley,La Trobe,2023-05-24,recorded,sown_crop,true,,assignment2_shapefile_2023
+caroleese,Caroleese,Trungley Hall,2024,C1,1153803,57.5855,Narrow Leaf Lupin,Narrow Leaf Lupin,PBA Bateman,2024-04-20,recorded,sown_crop,true,,assignment2_shapefile_2024
+caroleese,Caroleese,Trungley Hall,2025,C1,1153803,57.5855,Canola,Canola,44Y94CL,2025-04-25,recorded,sown_crop,true,,runtime_boundary
+caroleese,Caroleese,Trungley Hall,2026,C1,1153803,57.5855,Wheat,Wheat,Sundancer,2026-05-13,recorded,sown_crop,true,,runtime_boundary
+caroleese,Caroleese,Trungley Hall,2022,C2,1169569,88.2148,Wheat,Wheat,Vixen,2022-06-29,recorded,sown_crop,true,,assignment2_shapefile_2022
+caroleese,Caroleese,Trungley Hall,2023,C2,1169569,88.2148,Barley,Barley,La Trobe,2023-05-24,recorded,sown_crop,true,,assignment2_shapefile_2023
+caroleese,Caroleese,Trungley Hall,2024,C2,1169569,88.2148,Narrow Leaf Lupin,Narrow Leaf Lupin,PBA Bateman,2024-04-20,recorded,sown_crop,true,,assignment2_shapefile_2024
+caroleese,Caroleese,Trungley Hall,2025,C2,1169569,88.2148,Canola,Canola,44Y94CL,2025-04-25,recorded,sown_crop,true,,runtime_boundary
+caroleese,Caroleese,Trungley Hall,2026,C2,1169569,88.2148,Wheat,Wheat,Sundancer,2026-05-13,recorded,sown_crop,true,,runtime_boundary
+caroleese,Caroleese,Trungley Hall,2022,C3,1153804,24.4154,Wheat,Wheat,Vixen,2022-06-29,recorded,sown_crop,true,,assignment2_shapefile_2022
+caroleese,Caroleese,Trungley Hall,2023,C3,1153804,24.4154,Barley,Barley,La Trobe,2023-05-24,recorded,sown_crop,true,,assignment2_shapefile_2023
+caroleese,Caroleese,Trungley Hall,2024,C3,1153804,24.4154,Narrow Leaf Lupin,Narrow Leaf Lupin,PBA Bateman,2024-04-20,recorded,sown_crop,true,,assignment2_shapefile_2024
+caroleese,Caroleese,Trungley Hall,2025,C3,1153804,24.4154,Canola,Canola,44Y94CL,2025-04-25,recorded,sown_crop,true,,runtime_boundary
+caroleese,Caroleese,Trungley Hall,2026,C3,1153804,24.4154,Wheat,Wheat,Sundancer,2026-05-13,recorded,sown_crop,true,,runtime_boundary
+caroleese,Caroleese,Trungley Hall,2022,North Gully,1169571,122.8401,Narrow Leaf Lupin,Narrow Leaf Lupin,PBA Bateman,2022-06-30,recorded,sown_crop,true,,assignment2_shapefile_2022
+caroleese,Caroleese,Trungley Hall,2023,North Gully,1169571,122.8401,Canola,Canola,44Y30RR,2023-04-07,recorded,sown_crop,true,,assignment2_shapefile_2023
+caroleese,Caroleese,Trungley Hall,2024,North Gully,1169571,122.8401,Wheat,Wheat,Vixen,2024-05-15,recorded,sown_crop,true,,assignment2_shapefile_2024
+caroleese,Caroleese,Trungley Hall,2025,North Gully,1169571,122.8401,Canola,Canola,44Y94CL,2025-04-24,recorded,sown_crop,true,,runtime_boundary
+caroleese,Caroleese,Trungley Hall,2026,North Gully,1169571,122.8401,Wheat,Wheat,Sundancer,2026-05-12,recorded,sown_crop,true,,runtime_boundary
+caroleese,Caroleese,Trungley Hall,2022,South Gully,1153805,58.4971,Narrow Leaf Lupin,Narrow Leaf Lupin,PBA Bateman,2022-06-30,recorded,sown_crop,true,,assignment2_shapefile_2022
+caroleese,Caroleese,Trungley Hall,2023,South Gully,1153805,58.4971,Canola,Canola,44Y30RR,2023-04-07,recorded,sown_crop,true,,assignment2_shapefile_2023
+caroleese,Caroleese,Trungley Hall,2024,South Gully,1153805,58.4971,Wheat,Wheat,Vixen,2024-05-15,recorded,sown_crop,true,,assignment2_shapefile_2024
+caroleese,Caroleese,Trungley Hall,2025,South Gully,1153805,58.4971,Canola,Canola,44Y94CL,2025-04-24,recorded,sown_crop,true,,runtime_boundary
+caroleese,Caroleese,Trungley Hall,2026,South Gully,1153805,58.4971,Wheat,Wheat,Sundancer,2026-05-12,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Back of Stewarts,1169698,13.8146,Pasture – Annual Pasture,Pasture,Annual Pasture,,sowing_date_not_applicable_established_pasture,established_pasture,false,established_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Back of Stewarts,1169698,13.8146,Pasture – Annual Pasture,Pasture,Annual Pasture,,sowing_date_not_applicable_established_pasture,established_pasture,false,established_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Back of Stewarts,1169698,13.8146,Canola,Canola,44Y30RR,2024-04-04,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Back of Stewarts,1169698,13.8146,Wheat,Wheat,Illabo,2025-04-16,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Back of Stewarts,1169698,13.8146,Canola,Canola,PY525G,2026-04-11,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Big Lucerne,1153768,20.8593,Wheat,Wheat,Hellfire,2022-05-19,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Big Lucerne,1153768,20.8593,Canola,Canola,44Y30RR,2023-05-05,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Big Lucerne,1153768,20.8593,Wheat,Wheat,Vixen,2024-05-22,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Big Lucerne,1153768,20.8593,Canola,Canola,PY525G,2025-04-17,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Big Lucerne,1153768,20.8593,Wheat,Wheat,Illabo,2026-04-14,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Big Rye,1153769,28.728,Wheat,Wheat,Vixen,2022-07-05,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Big Rye,1153769,28.728,Canola,Canola,44Y30RR,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Big Rye,1153769,28.728,Wheat,Wheat,Vixen,2024-05-22,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Big Rye,1153769,28.728,Canola,Canola,PY525G,2025-04-17,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Big Rye,1153769,28.728,Wheat,Wheat,Illabo,2026-04-14,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Black Flat,1153770,7.463,Canola,Canola,44Y30RR,2022-05-21,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Black Flat,1153770,7.463,Wheat,Wheat,Vixen,2023-03-27,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Black Flat,1153770,7.463,Canola,Canola,44Y30RR,2024-04-04,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Black Flat,1153770,7.463,Wheat,Wheat,Illabo,2025-04-17,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Black Flat,1153770,7.463,Canola,Canola,PY525G,2026-04-11,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Copperbella,kanoona:historical:Copperbella,13.587,Wheat,Wheat,Vixen,2022-05-20,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Copperbella,kanoona:historical:Copperbella,13.587,Wheat,Wheat,Vixen,2023-05-05,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Copperbella,kanoona:historical:Copperbella,13.587,Canola,Canola,44Y30RR,2024-05-24,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Copperbella,1153771,30.341,Wheat,Wheat,Illabo,2025-04-16,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Copperbella,1153771,30.341,Canola,Canola,PY525G,2026-04-12,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Copperbella Creek,kanoona:historical:Copperbella Creek,15.7882,Pasture – Annual Pasture,Pasture,Annual Pasture,2022-03-12,recorded,sown_pasture,false,sown_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Copperbella Creek,kanoona:historical:Copperbella Creek,15.7882,Canola,Canola,44Y30RR,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Copperbella Creek,kanoona:historical:Copperbella Creek,15.7882,Wheat,Wheat,Vixen,2024-05-24,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2022,Far Manning,1169689,24.9283,Pasture – Annual Pasture,Pasture,Annual Pasture,,sowing_date_not_applicable_established_pasture,established_pasture,false,established_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Far Manning,1169689,24.9283,Canola,Canola,44Y30RR,2023-05-05,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Far Manning,1169689,24.9283,Wheat,Wheat,Vixen,2024-05-24,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Far Manning,1169689,24.9283,Canola,Canola,PY525G,2025-04-18,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Far Manning,1169689,24.9283,Wheat,Wheat,Illabo,2026-04-13,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,First Manning,1153772,41.7365,Canola,Canola,44Y30RR,2022-04-06,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,First Manning,1153772,41.7365,Wheat,Wheat,Vixen,2023-04-04,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,First Manning,1153772,41.7365,Wheat,Wheat,Vixen,2024-05-24,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,First Manning,1153772,41.7365,Canola,Canola,PY525G,2025-04-18,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,First Manning,1153772,41.7365,Wheat,Wheat,Illabo,2026-04-14,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Hayshed,kanoona:historical:Hayshed,5.809,Wheat,Wheat,Vixen,2022-05-21,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Hayshed,kanoona:historical:Hayshed,5.809,Canola,Canola,44Y30RR,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Hayshed,kanoona:historical:Hayshed,5.809,Wheat,Wheat,Vixen,2024-05-21,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2022,Hill 50,1153774,18.763,Wheat,Wheat,Vixen,2022-06-09,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Hill 50,1153774,18.763,Canola,Canola,44Y30RR,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Hill 50,1153774,18.763,Wheat,Wheat,Vixen,2024-05-24,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Hill 50,1153774,18.763,Canola,Canola,PY525G,2025-04-21,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Hill 50,1153774,18.763,Wheat,Wheat,Illabo,2026-04-13,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Hill Tank,1153775,22.3515,Wheat,Wheat,Vixen,2022-05-20,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Hill Tank,1153775,22.3515,Canola,Canola,44Y30RR,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Hill Tank,1153775,22.3515,Wheat,Wheat,Vixen,2024-05-24,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Hill Tank,1153775,22.3515,Canola,Canola,PY525G,2025-04-21,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Hill Tank,1153775,22.3515,Wheat,Wheat,Illabo,2026-04-13,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,House,kanoona:historical:House,7.3042,Pasture – Annual Pasture,Pasture,Annual Pasture,,sowing_date_not_applicable_established_pasture,established_pasture,false,established_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,House,kanoona:historical:House,7.3042,Pasture – Annual Pasture,Pasture,Annual Pasture,,sowing_date_not_applicable_established_pasture,established_pasture,false,established_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,House,kanoona:historical:House,7.3042,Canola,Canola,44Y30RR,2024-05-22,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2022,Lane Lucerne,kanoona:historical:Lane Lucerne,26.187,Canola,Canola,44Y30RR,2022-04-05,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Lane Lucerne,kanoona:historical:Lane Lucerne,26.187,Wheat,Wheat,Vixen,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Lane Lucerne,kanoona:historical:Lane Lucerne,26.187,Canola,Canola,44Y30RR,2024-05-21,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Lane Lucerne,1153777,32.0088,Wheat,Wheat,Illabo,2025-04-16,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Lane Lucerne,1153777,32.0088,Canola,Canola,PY525G,2026-04-10,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Little Hill,1153778,25.2764,Pasture – Annual Pasture,Pasture,Annual Pasture,2022-03-12,recorded,sown_pasture,false,sown_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Little Hill,1153778,25.2764,Canola,Canola,44Y30RR,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Little Hill,1153778,25.2764,Wheat,Wheat,Vixen,2024-05-24,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Little Hill,1153778,25.2764,Canola,Canola,PY525G,2025-04-21,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Little Hill,1153778,25.2764,Wheat,Wheat,Illabo,2026-04-13,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Oat Paddock,kanoona:historical:Oat Paddock,12.7284,Wheat,Wheat,Vixen,2022-05-21,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Oat Paddock,kanoona:historical:Oat Paddock,12.7284,Canola,Canola,44Y30RR,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Oat Paddock,kanoona:historical:Oat Paddock,12.7284,Wheat,Wheat,Vixen,2024-05-22,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Oat Paddock,1153779,20.3095,Wheat,Wheat,Illabo,2025-04-17,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Oat Paddock,1153779,20.3095,Canola,Canola,PY525G,2026-04-10,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Pump Lane,1153780,6.9757,Pasture – Annual Pasture,Pasture,Annual Pasture,2022-07-05,recorded,sown_pasture,false,sown_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Pump Lane,1153780,6.9757,Pasture – Annual Pasture,Pasture,Annual Pasture,2023-03-25,recorded,sown_pasture,false,sown_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Pump Lane,1153780,6.9757,Pasture – Annual Pasture,Pasture,Annual Pasture,,sowing_date_not_applicable_established_pasture,established_pasture,false,established_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Pump Lane,1153780,6.9757,Pasture – Annual Pasture,Pasture,Annual Pasture,,sowing_date_not_applicable_established_pasture,established_pasture,false,established_pasture_excluded_from_DAS_HVVI,runtime_boundary
+kanoona,Kanoona,Harden,2026,Pump Lane,1153780,6.9757,Pasture – Annual Pasture,Pasture,Annual Pasture,,sowing_date_not_applicable_established_pasture,established_pasture,false,established_pasture_excluded_from_DAS_HVVI,runtime_boundary
+kanoona,Kanoona,Harden,2022,Sheepyard,1153781,39.8935,Pasture – Annual Pasture,Pasture,Annual Pasture,2022-03-12,recorded,sown_pasture,false,sown_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Sheepyard,1153781,39.8935,Canola,Canola,44Y30RR,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Sheepyard,1153781,39.8935,Wheat,Wheat,Vixen,2024-05-24,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Sheepyard,1153781,39.8935,Canola,Canola,PY525G,2025-04-21,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Sheepyard,1153781,39.8935,Wheat,Wheat,Illabo,2026-04-13,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Smiths,1153782,38.3797,Canola,Canola,44Y30RR,2022-05-05,recorded,sown_crop,true,,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Smiths,1153782,38.3797,Wheat,Wheat,Vixen,2023-03-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Smiths,1153782,38.3797,Canola,Canola,44Y30RR,2024-04-05,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Smiths,1153782,38.3797,Wheat,Wheat,Illabo,2025-04-16,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Smiths,1153782,38.3797,Canola,Canola,PY525G,2026-04-11,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2022,Stewarts,1169697,14.353,Pasture – Annual Pasture,Pasture,Annual Pasture,,sowing_date_not_applicable_established_pasture,established_pasture,false,established_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2022
+kanoona,Kanoona,Harden,2023,Stewarts,1169697,14.353,Pasture – Annual Pasture,Pasture,Annual Pasture,,sowing_date_not_applicable_established_pasture,established_pasture,false,established_pasture_excluded_from_DAS_HVVI,assignment2_shapefile_2023
+kanoona,Kanoona,Harden,2024,Stewarts,1169697,14.353,Canola,Canola,44Y30RR,2024-04-04,recorded,sown_crop,true,,assignment2_shapefile_2024
+kanoona,Kanoona,Harden,2025,Stewarts,1169697,14.353,Wheat,Wheat,Illabo,2025-04-16,recorded,sown_crop,true,,runtime_boundary
+kanoona,Kanoona,Harden,2026,Stewarts,1169697,14.353,Canola,Canola,PY525G,2026-04-11,recorded,sown_crop,true,,runtime_boundary
+rio,Rio,Lease country,2022,Rio Chanel,1169659,70.0555,Canola,Canola,44Y30RR,2022-07-10,recorded,sown_crop,true,,assignment2_shapefile_2022
+rio,Rio,Lease country,2023,Rio Chanel,1169659,70.0555,Canola,Canola,44Y30RR,2023-06-04,recorded,sown_crop,true,,assignment2_shapefile_2023
+rio,Rio,Lease country,2024,Rio Chanel,1169659,70.0555,Wheat,Wheat,Vixen,2024-05-10,recorded,sown_crop,true,,assignment2_shapefile_2024
+rio,Rio,Lease country,2025,Rio Chanel,1169659,70.0555,Wheat,Wheat,Illabo,2025-04-22,recorded,sown_crop,true,,runtime_boundary
+rio,Rio,Lease country,2022,Rio North,1169660,462.4159,Narrow Leaf Lupin,Narrow Leaf Lupin,PBA Bateman,2022-04-19,recorded,sown_crop,true,,assignment2_shapefile_2022
+rio,Rio,Lease country,2023,Rio North,1169660,462.4159,Wheat,Wheat,Vixen,2023-06-02,recorded,sown_crop,true,,assignment2_shapefile_2023
+rio,Rio,Lease country,2024,Rio North,1169660,462.4159,Barley,Barley,La Trobe,2024-05-29,recorded,sown_crop,true,,assignment2_shapefile_2024
+rio,Rio,Lease country,2025,Rio North,1169660,462.4159,Wheat,Wheat,Illabo,2025-04-24,recorded,sown_crop,true,,runtime_boundary
+rio,Rio,Lease country,2022,Rio South,1169641,376.4977,Canola,Canola,44Y30RR,2022-07-10,recorded,sown_crop,true,,assignment2_shapefile_2022
+rio,Rio,Lease country,2023,Rio South,1169641,376.4977,Canola,Canola,44Y30RR,2023-04-14,recorded,sown_crop,true,,assignment2_shapefile_2023
+rio,Rio,Lease country,2024,Rio South,1169641,376.4977,Wheat,Wheat,Vixen,2024-05-10,recorded,sown_crop,true,,assignment2_shapefile_2024
+rio,Rio,Lease country,2025,Rio South,1169641,376.4977,Wheat,Wheat,Illabo,2025-04-22,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2022,D1,1153767,71.4485,Canola,Canola,44Y30RR,2022-07-10,recorded,sown_crop,true,,assignment2_shapefile_2022
+tullokan,Tullokan / Dalkeith,Trungley Hall,2023,D1,1153767,71.4485,Wheat,Wheat,Vixen,2023-05-30,recorded,sown_crop,true,,assignment2_shapefile_2023
+tullokan,Tullokan / Dalkeith,Trungley Hall,2024,D1,1153767,71.4485,Wheat,Wheat,Vixen,2024-05-17,recorded,sown_crop,true,,assignment2_shapefile_2024
+tullokan,Tullokan / Dalkeith,Trungley Hall,2025,D1,1153767,71.4485,Barley,Barley,Minotaur,2025-06-04,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2026,D1,1153767,71.4485,Faba Bean,Faba Bean,PBA Samira,2026-04-30,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2022,T1,1153756,49.4994,Canola,Canola,44Y30RR,2022-04-26,recorded,sown_crop,true,,assignment2_shapefile_2022
+tullokan,Tullokan / Dalkeith,Trungley Hall,2023,T1,1153756,49.4994,Wheat,Wheat,Vixen,2023-05-30,recorded,sown_crop,true,,assignment2_shapefile_2023
+tullokan,Tullokan / Dalkeith,Trungley Hall,2024,T1,1153756,49.4994,Wheat,Wheat,Vixen,2024-05-16,recorded,sown_crop,true,,assignment2_shapefile_2024
+tullokan,Tullokan / Dalkeith,Trungley Hall,2025,T1,1153756,49.4994,Canola,Canola,44Y94CL,2025-04-26,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2026,T1,1153756,49.4994,Wheat,Wheat,Sundancer,2026-05-09,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2022,T2,1153760,49.1477,Canola,Canola,44Y30RR,2022-04-25,recorded,sown_crop,true,,assignment2_shapefile_2022
+tullokan,Tullokan / Dalkeith,Trungley Hall,2023,T2,1153760,49.1477,Wheat,Wheat,Vixen,2023-05-30,recorded,sown_crop,true,,assignment2_shapefile_2023
+tullokan,Tullokan / Dalkeith,Trungley Hall,2024,T2,1153760,49.1477,Wheat,Wheat,Vixen,2024-05-16,recorded,sown_crop,true,,assignment2_shapefile_2024
+tullokan,Tullokan / Dalkeith,Trungley Hall,2025,T2,1153760,49.1477,Canola,Canola,44Y94CL,2025-04-26,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2026,T2,1153760,49.1477,Wheat,Wheat,Sundancer,2026-05-09,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2022,T3,1153761,59.2271,Canola,Canola,44Y30RR,2022-04-26,recorded,sown_crop,true,,assignment2_shapefile_2022
+tullokan,Tullokan / Dalkeith,Trungley Hall,2023,T3,1153761,59.2271,Wheat,Wheat,Vixen,2023-05-30,recorded,sown_crop,true,,assignment2_shapefile_2023
+tullokan,Tullokan / Dalkeith,Trungley Hall,2024,T3,1153761,59.2271,Wheat,Wheat,Vixen,2024-05-16,recorded,sown_crop,true,,assignment2_shapefile_2024
+tullokan,Tullokan / Dalkeith,Trungley Hall,2025,T3,1153761,59.2271,Canola,Canola,44Y94CL,2025-04-26,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2026,T3,1153761,59.2271,Wheat,Wheat,Sundancer,2026-05-09,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2022,T4,1153762,65.3824,Wheat,Wheat,Scepter,2022-07-01,recorded,sown_crop,true,,assignment2_shapefile_2022
+tullokan,Tullokan / Dalkeith,Trungley Hall,2023,T4,1153762,65.3824,Canola,Canola,44Y30RR,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+tullokan,Tullokan / Dalkeith,Trungley Hall,2024,T4,1153762,65.3824,Wheat,Wheat,Vixen,2024-05-17,recorded,sown_crop,true,,assignment2_shapefile_2024
+tullokan,Tullokan / Dalkeith,Trungley Hall,2025,T4,1153762,65.3824,Barley,Barley,Minotaur,2025-06-05,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2026,T4,1153762,65.3824,Faba Bean,Faba Bean,PBA Samira,2026-05-01,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2022,T5,1153763,54.7553,Wheat,Wheat,Scepter,2022-07-01,recorded,sown_crop,true,,assignment2_shapefile_2022
+tullokan,Tullokan / Dalkeith,Trungley Hall,2023,T5,1153763,54.7553,Canola,Canola,44Y30RR,2023-04-28,recorded,sown_crop,true,,assignment2_shapefile_2023
+tullokan,Tullokan / Dalkeith,Trungley Hall,2024,T5,1153763,54.7553,Wheat,Wheat,Vixen,2024-05-17,recorded,sown_crop,true,,assignment2_shapefile_2024
+tullokan,Tullokan / Dalkeith,Trungley Hall,2025,T5,1153763,54.7553,Barley,Barley,Minotaur,2025-06-05,recorded,sown_crop,true,,runtime_boundary
+tullokan,Tullokan / Dalkeith,Trungley Hall,2026,T5,1153763,54.7553,Faba Bean,Faba Bean,PBA Samira,2026-05-01,recorded,sown_crop,true,,runtime_boundary
+woodlands,Woodlands,Lease country,2025,Woodlands,1616828,326.8295,Narrow Leaf Lupin,Narrow Leaf Lupin,PBA Bateman,2025-05-08,recorded,sown_crop,true,,runtime_boundary
+woodlands,Woodlands,Lease country,2026,Woodlands,1616828,326.8295,Canola,Canola,44Y94CL,2026-04-24,recorded,sown_crop,true,,runtime_boundary

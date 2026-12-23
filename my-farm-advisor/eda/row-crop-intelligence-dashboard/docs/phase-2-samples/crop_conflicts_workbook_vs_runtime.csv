@@ -1,0 +1,7 @@
+farm_slug,farm_label,zone,year,paddock,workbook_crop,runtime_field_crops_crop,resolution
+kanoona,Kanoona,Harden,2022,Copperbella,Wheat,Pasture,workbook_is_authoritative
+kanoona,Kanoona,Harden,2023,Copperbella,Wheat,Canola,workbook_is_authoritative
+kanoona,Kanoona,Harden,2024,Copperbella,Canola,Wheat,workbook_is_authoritative
+tullokan,Tullokan / Dalkeith,Trungley Hall,2026,D1,Faba Bean,Faba/Broad/Field Bean,workbook_is_authoritative
+tullokan,Tullokan / Dalkeith,Trungley Hall,2026,T4,Faba Bean,Faba/Broad/Field Bean,workbook_is_authoritative
+tullokan,Tullokan / Dalkeith,Trungley Hall,2026,T5,Faba Bean,Faba/Broad/Field Bean,workbook_is_authoritative

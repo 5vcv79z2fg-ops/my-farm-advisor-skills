@@ -1,0 +1,2 @@
+field_id,farm_slug,paddock_name,farm,region,year,crop,variety,area_ha,season_start,source
+1153763,tullokan,T5,Tullokan / Dalkeith,Trungley Hall,2025,Barley,Minotaur,54.76,2025-04-01,"eda-field-comparison examples/panel_field_year.csv (2025 row)"
